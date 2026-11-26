@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Segun Agboola — professional video editor specializing in YouTube automation, documentaries, explainers, podcasts and commercial video ads.">
+<title>Segun Agboola | Video Editor & YouTube Video Production</title>
+<style>
+:root{--bg:#090b0d;--panel:#121619;--panel2:#171d20;--text:#f4f6f5;--muted:#aab4b0;--accent:#c7f36b;--line:#293238}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,Arial,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,92%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:#090b0de8;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:800;letter-spacing:.3px}.brand span{color:var(--accent)}
+nav .links{display:flex;gap:24px;color:var(--muted);font-size:.94rem}nav a:hover{color:var(--accent)}
+.hero{padding:92px 0 76px;display:grid;grid-template-columns:1.2fr .8fr;gap:45px;align-items:center}
+.eyebrow{color:var(--accent);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:.78rem}
+h1{font-size:clamp(2.7rem,6vw,5.2rem);line-height:1.02;letter-spacing:-3px;margin:18px 0}
+h1 em{font-style:normal;color:var(--accent)}.lead{color:var(--muted);font-size:1.12rem;max-width:650px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;padding:12px 19px;border-radius:9px;font-weight:750;background:var(--accent);color:#111}.btn.secondary{background:transparent;border:1px solid #58645c;color:var(--text)}
+.hero-video{position:relative;overflow:hidden;border:1px solid #354239;border-radius:22px;background:#101416;box-shadow:0 24px 70px #0008;aspect-ratio:16/10}.hero-video video{display:block;width:100%;height:100%;object-fit:cover}.hero-video:after{content:"SHOWREEL · VIDEO PRODUCTION";position:absolute;left:18px;bottom:16px;padding:7px 11px;border:1px solid #ffffff35;border-radius:7px;background:#090b0dbb;color:#f4f6f5;font-size:.68rem;font-weight:800;letter-spacing:1.2px;backdrop-filter:blur(8px)}
+.hero-card .monogram{font-size:5rem;font-weight:900;line-height:1;color:var(--accent)}.hero-card p{color:var(--muted)}
+section{padding:66px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:28px}
+h2{font-size:clamp(2rem,4vw,3rem);line-height:1.1;margin:8px 0}.sub{color:var(--muted);max-width:650px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.project{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:transform .2s,border-color .2s}
+.project:hover{transform:translateY(-4px);border-color:#718b54}.thumbnail-link{display:block}.thumbnail-link:focus-visible{outline:3px solid var(--accent);outline-offset:3px}.project img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:#202629}
+.project-body{padding:20px}.tag{font-size:.72rem;letter-spacing:1px;text-transform:uppercase;color:var(--accent);font-weight:800}
+.project h3{margin:7px 0 5px;font-size:1.25rem}.project p{margin:0 0 12px;color:var(--muted);font-size:.94rem}
+.project a{color:var(--accent);font-weight:750;font-size:.9rem}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.service{padding:22px;border:1px solid var(--line);background:var(--panel);border-radius:14px}.service h3{margin:0 0 8px}.service p{margin:0;color:var(--muted);font-size:.93rem}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:35px}.about p{color:var(--muted)}.tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.tools span{border:1px solid var(--line);padding:8px 12px;border-radius:999px;color:#dce4df;font-size:.9rem}
+.contact{background:linear-gradient(130deg,#17201a,#101416);border:1px solid #354239;border-radius:20px;padding:32px;display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.contact p{color:var(--muted)}.contact-links{display:grid;gap:12px}.contact-link{padding:14px 16px;background:#0c1110;border:1px solid var(--line);border-radius:10px}
+.app-contact{display:flex;align-items:center;gap:13px;transition:border-color .2s,transform .2s}
+.app-contact:hover{border-color:var(--accent);transform:translateX(3px)}
+.app-contact small{display:block;color:var(--muted)}
+.app-icon{width:42px;height:42px;flex:0 0 42px;border-radius:12px;display:grid;place-items:center;background:#202a2b}
+.app-icon svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.email-icon{color:#f4f6f5;background:#34434b}.whatsapp-icon{color:#7bea9a;background:#153c2a}
+.drive-icon{color:#83b7ff;background:#1b3150}.linkedin-icon{color:#73bfff;background:#123657}
+.contact-arrow{margin-left:auto;color:var(--accent);font-size:1.1rem}.contact-link small{display:block;color:var(--muted)}
+footer{padding:28px 0;color:var(--muted);font-size:.88rem}
+@media(max-width:760px){nav{align-items:flex-start;padding:18px 0;flex-direction:column}.links{flex-wrap:wrap;gap:14px!important}.hero,.about,.contact{grid-template-columns:1fr}.hero{padding:62px 0}.grid,.services{grid-template-columns:1fr}.section-head{display:block}h1{letter-spacing:-1.5px}}
+</style>
+</head>
+<body>
+<header><nav class="wrap"><a class="brand" href="#">SEGUN <span>AGBOOLA.</span></a><div class="links"><a href="#work">Work</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></div></nav></header>
+<main>
+<div class="wrap hero">
+ <div><div class="eyebrow">Video editor · YouTube video production</div>
+ <h1>Ideas become videos <em>people want to watch.</em></h1>
+ <p class="lead">I help YouTube creators, automation channels and businesses turn scripts, footage and ideas into polished, engaging videos — from cinematic documentaries to explainers, podcasts and ads.</p>
+ <div class="actions"><a class="btn" href="#contact">Let's work together</a><a class="btn secondary" href="#work">Explore my work</a></div></div>
+ <div class="hero-video"><video controls autoplay muted loop playsinline preload="metadata" poster="assets/hero-showreel-poster.jpg" aria-label="Segun Agboola video editing showreel"><source src="assets/hero-showreel.mp4" type="video/mp4">Your browser does not support HTML video.</video></div>
+</div>
+
+<section id="work"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Selected portfolio</div><h2>Work & creative showcases</h2></div><p class="sub">A selection of video styles and production categories I can create for channels, creators and brands.</p></div>
+<div class="grid">
+ <article class="project"><a class="thumbnail-link" href="https://drive.google.com/drive/folders/1ewhCNw_ypQaP7Z1BLjPeF-LeyXj1VNBZ?usp=drive_link" target="_blank" rel="noopener" aria-label="View Faceless YouTube video production showcase on Google Drive"><img src="assets/faceless-youtube.png" alt="Faceless YouTube video production showcase"></a><div class="project-body"><div class="tag">YouTube automation</div><h3>Faceless YouTube Video Production</h3><p>Script-led videos with engaging B-roll, AI-assisted visuals, motion graphics and sound design for faceless channels.</p><a href="https://drive.google.com/drive/folders/1ewhCNw_ypQaP7Z1BLjPeF-LeyXj1VNBZ?usp=drive_link" target="_blank" rel="noopener">View portfolio files ↗</a></div></article>
+ <article class="project"><a class="thumbnail-link" href="https://drive.google.com/drive/folders/1ewhCNw_ypQaP7Z1BLjPeF-LeyXj1VNBZ?usp=drive_link" target="_blank" rel="noopener" aria-label="View Geopolitics documentary editing showcase on Google Drive"><img src="assets/geopolitics-documentary.png" alt="Geopolitics documentary editing showcase"></a><div class="project-body"><div class="tag">Documentary · Animated maps</div><h3>Geopolitics Documentary Editing</h3><p>Cinematic storytelling supported by animated maps, archival-style visuals, pacing and layered sound design.</p><a href="https://drive.google.com/drive/folders/1ewhCNw_ypQaP7Z1BLjPeF-LeyXj1VNBZ?usp=drive_link" target="_blank" rel="noopener">View portfolio files ↗</a></div></article>
+ <article class="project"><a class="thumbnail-link" href="https://drive.google.com/drive/folders/1ewhCNw_ypQaP7Z1BLjPeF-LeyXj1VNBZ?usp=drive_link" target="_blank" rel="noopener" aria-label="View True crime documentary editing showcase on Google Drive"><img src="assets/true-crime-documentary.png" alt="True crime documentary editing showcase"></a><div class="project-body"><div class="tag">Documentary · True crime</div><h3>True Crime Documentary Editing</h3><p>Atmospheric case-file visuals, evidence-led sequences, suspenseful pacing and cinematic audio treatment.</p><a href="https://drive.google.com/drive/folders/1ewhCNw_ypQaP7Z1BLjPeF-LeyXj1VNBZ?usp=drive_link" target="_blank" rel="noopener">View portfolio files ↗</a></div></article>
+ <article class="project"><a class="thumbnail-link" href="https://drive.google.com/drive/folders/1ewhCNw_ypQaP7Z1BLjPeF-LeyXj1VNBZ?usp=drive_link" target="_blank" rel="noopener" aria-label="View Cinematic technology investigation documentary showcase on Google Drive"><img src="assets/tech-investigation.png" alt="Cinematic technology investigation documentary showcase"></a><div class="project-body"><div class="tag">Tech · Investigative storytelling</div><h3>Cinematic Tech Investigation</h3><p>Visual storytelling for technology and investigative topics, combining dramatic imagery, motion graphics and sound design.</p><a href="https://drive.google.com/drive/folders/1ewhCNw_ypQaP7Z1BLjPeF-LeyXj1VNBZ?usp=drive_link" target="_blank" rel="noopener">View portfolio files ↗</a></div></article>
+ <article class="project"><a class="thumbnail-link" href="https://drive.google.com/drive/folders/1ewhCNw_ypQaP7Z1BLjPeF-LeyXj1VNBZ?usp=drive_link" target="_blank" rel="noopener" aria-label="View Finance and business video editing showcase on Google Drive"><img src="assets/finance-business.png" alt="Finance and business video editing showcase"></a><div class="project-body"><div class="tag">Finance · Business</div><h3>Finance & Business YouTube Videos</h3><p>Educational business content with charts, graphics, stock footage, captions and clean narration-led editing.</p><a href="https://drive.google.com/drive/folders/1ewhCNw_ypQaP7Z1BLjPeF-LeyXj1VNBZ?usp=drive_link" target="_blank" rel="noopener">View portfolio files ↗</a></div></article>
+ <article class="project"><a class="thumbnail-link" href="https://drive.google.com/drive/folders/1ewhCNw_ypQaP7Z1BLjPeF-LeyXj1VNBZ?usp=drive_link" target="_blank" rel="noopener" aria-label="View B2B SaaS software explainer showcase on Google Drive"><img src="assets/b2b-saas-explainer.png" alt="B2B SaaS software explainer showcase"></a><div class="project-body"><div class="tag">B2B · SaaS explainer</div><h3>B2B SaaS Explainer & Product Demo</h3><p>Software walkthroughs that clarify product features, demonstrate workflows and communicate business value.</p><a href="https://drive.google.com/drive/folders/1ewhCNw_ypQaP7Z1BLjPeF-LeyXj1VNBZ?usp=drive_link" target="_blank" rel="noopener">View portfolio files ↗</a></div></article>
+ <article class="project"><a class="thumbnail-link" href="https://drive.google.com/drive/folders/1ewhCNw_ypQaP7Z1BLjPeF-LeyXj1VNBZ?usp=drive_link" target="_blank" rel="noopener" aria-label="View Professional podcast video editing showcase on Google Drive"><img src="assets/podcast-editing.png" alt="Professional podcast video editing showcase"></a><div class="project-body"><div class="tag">Podcast · Interviews</div><h3>Professional Podcast Video Editing</h3><p>Multi-camera podcast and interview edits with clean cuts, captions, audio enhancement and short-form clips.</p><a href="https://drive.google.com/drive/folders/1ewhCNw_ypQaP7Z1BLjPeF-LeyXj1VNBZ?usp=drive_link" target="_blank" rel="noopener">View portfolio files ↗</a></div></article>
+ <article class="project"><a class="thumbnail-link" href="https://drive.google.com/drive/folders/1ewhCNw_ypQaP7Z1BLjPeF-LeyXj1VNBZ?usp=drive_link" target="_blank" rel="noopener" aria-label="View UGC video ads editing showcase on Google Drive"><img src="assets/ugc-video-ads.png" alt="UGC video ads editing showcase"></a><div class="project-body"><div class="tag">UGC · Commercial ads</div><h3>UGC & Short-Form Video Ads</h3><p>Product-focused social ads built around strong hooks, product visuals, captions and platform-ready pacing.</p><a href="https://drive.google.com/drive/folders/1ewhCNw_ypQaP7Z1BLjPeF-LeyXj1VNBZ?usp=drive_link" target="_blank" rel="noopener">View portfolio files ↗</a></div></article>
+</div></div></section>
+
+<section id="services"><div class="wrap"><div class="eyebrow">What I do</div><h2>Video production services</h2><div class="services">
+ <div class="service"><h3>Complete YouTube Production</h3><p>From voiceover and script assets to final edit, visuals, pacing and sound design.</p></div>
+ <div class="service"><h3>Faceless & Automation Channels</h3><p>Engaging long-form videos for documentary, storytelling, finance, business and educational channels.</p></div>
+ <div class="service"><h3>Documentaries & Explainers</h3><p>Cinematic storytelling, animated maps, software explainers and informative visual sequences.</p></div>
+ <div class="service"><h3>Podcast & Interview Editing</h3><p>Multi-camera editing, dialogue cleanup, captions and social cutdowns.</p></div>
+ <div class="service"><h3>UGC & Promotional Ads</h3><p>Product videos, short-form ads and promotional content for brands and businesses.</p></div>
+ <div class="service"><h3>Short-Form Content</h3><p>Vertical clips for YouTube Shorts, Instagram Reels and TikTok.</p></div>
+</div></div></section>
+
+<section id="about"><div class="wrap about"><div><div class="eyebrow">A little about me</div><h2>Thoughtful editing. Clear storytelling.</h2><p>I'm Segun Agboola, a video editor with 3–5 years of experience helping creators, YouTube channel owners and businesses turn ideas into engaging video content. My primary focus is complete YouTube video production, especially for faceless and automation channels.</p><p>I combine strong pacing, visual storytelling, motion graphics, sound design and AI-assisted production to create polished videos tailored to each audience.</p></div><div><h3>Tools I work with</h3><div class="tools"><span>Adobe Premiere Pro</span><span>After Effects</span><span>CapCut</span><span>AI-assisted production</span><span>Motion graphics</span><span>Sound design</span></div><h3 style="margin-top:28px">My process</h3><p>Understand the brief → Plan the visual direction → Edit and refine → Deliver a publish-ready video.</p></div></div></section>
+
+<section id="contact"><div class="wrap"><div class="contact"><div><div class="eyebrow">Have a project in mind?</div><h2>Let's make something worth watching.</h2><p>Tell me about your channel, content goals or next campaign. Reach out directly using any of the contact options.</p><a class="btn" href="mailto:segunjagboola@gmail.com?subject=Video%20Editing%20Inquiry">Email me about a project</a></div>
+<div class="contact-links">
+ <a class="contact-link app-contact" href="mailto:segunjagboola@gmail.com"><span class="app-icon email-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></span><span><strong>Email</strong><small>segunjagboola@gmail.com</small></span><span class="contact-arrow">↗</span></a>
+ <a class="contact-link app-contact" href="https://wa.me/2347071165742" target="_blank" rel="noopener"><span class="app-icon whatsapp-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 11.5a8.2 8.2 0 0 1-12.1 7.2L4 20l1.3-3.7A8.2 8.2 0 1 1 20 11.5Z"/><path d="M9 8.5c.5 2.3 2.2 4 4.5 4.5l1-1 2 1c-.3 1.5-1.4 2.3-2.8 2.1-3.6-.6-6.2-3.2-6.8-6.8-.2-1.4.6-2.5 2.1-2.8l1 2-1 1Z"/></svg></span><span><strong>WhatsApp</strong><small>+234 707 116 5742</small></span><span class="contact-arrow">↗</span></a>
+ <a class="contact-link app-contact" href="https://drive.google.com/drive/folders/1ewhCNw_ypQaP7Z1BLjPeF-LeyXj1VNBZ?usp=drive_link" target="_blank" rel="noopener"><span class="app-icon drive-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 3-7 12 3 5h14l3-5-7-12H9Z"/><path d="M9 3 2 15h14l6 0M5 20l6-10"/></svg></span><span><strong>Google Drive Portfolio</strong><small>Browse my video work</small></span><span class="contact-arrow">↗</span></a>
+ <a class="contact-link app-contact" href="https://www.linkedin.com/in/segun-agboola-video-editor/" target="_blank" rel="noopener"><span class="app-icon linkedin-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 9v10M5 5v.1M10 19v-6a4 4 0 0 1 8 0v6M10 9v10"/></svg></span><span><strong>LinkedIn</strong><small>Connect with me professionally</small></span><span class="contact-arrow">↗</span></a>
+</div></div></div></section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> Segun Agboola. Video editing & YouTube video production.</div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
